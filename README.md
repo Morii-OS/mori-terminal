@@ -1,8 +1,9 @@
-# CutefishOS Terminal
+# Mori Terminal
 
-A terminal emulator for Cutefish.
+The terminal emulator of the Mori desktop: tabs and splits, true colour, scrollback, search, links, and the shell-integration click-to-move, drawn with cutefish-toolkit.
 
-<img src="screenshots/terminal.png" alt="Terminal" width="897">
+No screenshot yet. `terminal.png` came with the repository from the upstream project, and the prompt sits in `~/cutefish-dev` and the listing shows `cutefish-calculator.desktop`. It is kept as an engineering reference, not as a picture of Mori OS.
+Mori's own captures come once the Mori session boots - see [screenshots/README.md](screenshots/README.md).
 
 The terminal's state, its parsing, scrollback, selection, search and input
 encoding come from [libghostty-vt](https://github.com/ghostty-org/ghostty)
@@ -69,3 +70,29 @@ repository's own.
 ## License
 
 MIT; see [LICENSE](LICENSE).
+
+## Part of Mori OS
+
+Mori OS is a personal Linux distribution for people at home on a Mac. Its desktop
+is derived from the [Cutefish](https://github.com/cutefishos) desktop, and this
+repository is Mori's copy of
+[`cutefishos/terminal`](https://github.com/cutefishos/terminal).
+
+**What is whose.** Its terminal state machine is [libghostty-vt](https://github.com/ghostty-org/ghostty) (MIT), packaged here as `cutefish-ghostty-vt`, and the pty, the drawing and the windows are this repository's own.
+
+**Provenance.** No commit was rewritten and no licence header was changed during
+the migration, so `git log` and `git blame` in this repository still name the
+original authors. The licence terms of each component and the record of what Mori
+is built on live in
+[`mori-os`](https://github.com/Morii-OS/mori-os) — see
+[docs/architecture.md](https://github.com/Morii-OS/mori-os/blob/main/docs/architecture.md)
+for how the pieces fit.
+
+**Build.** This repository is compiled and tested by Mori's own continuous
+integration, the reusable workflows in
+[`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
+every push and pull request.
+
+**Status.** Mori CI builds it and runs its 108 tests on every push and pull request. Mori publishes no download yet - no APT repository, no signing key of its own, no ISO to install from - so the way to use it is to build it from source.
+
+**Contributing.** [How to send a change](https://github.com/Morii-OS/.github/blob/main/CONTRIBUTING.md) - [build guide](https://github.com/Morii-OS/mori-os/blob/main/docs/building.md) - [where to ask](https://github.com/Morii-OS/.github/blob/main/SUPPORT.md)
