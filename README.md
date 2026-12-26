@@ -20,11 +20,13 @@ is found as the pkg-config module `cutefish-ghostty-vt`, which the Cutefish
 package `cutefish-ghostty-vt-dev` provides.
 
 Debian/Ubuntu Dependencies:
+
 ```sh
 sudo apt install cmake pkg-config libpcre2-dev libxkbcommon-dev
 ```
 
 ## Build and install
+
 ```sh
 mkdir build
 cd build
